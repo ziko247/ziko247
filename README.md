@@ -1,7 +1,5 @@
+![Zakaria Elmazghi — Data Science & Artificial Intelligence](banner.gif)
 
-<p align="center">
-  <img src="autumn-pagoda-maples-1920x1080.gif" alt="Autumn Pagoda Maples, animated ASCII art" width="720">
-</p>
 
 
 ## About me
@@ -55,3 +53,8 @@ I'm happy to discuss applied AI projects, exchange ideas, and collaborate with o
 ziko247@github:~$ exit
 Outside of programming: a little piano, a little chess. ♫ ♟
 ```
+
+
+<p align="center">
+  <img src="autumn-pagoda-maples-1920x1080.gif" alt="Autumn Pagoda Maples, animated ASCII art" width="720">
+</p>
