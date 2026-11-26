@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="assets/autumn-pagoda-maples.gif" alt="Autumn Pagoda Maples, animated ASCII art" width="720">
+</p>
+
 <p align="center">
   <img src="banner.svg" alt="Zakaria Elmazghi — Data Science and Artificial Intelligence" width="100%" />
 </p>
