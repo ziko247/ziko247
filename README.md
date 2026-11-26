@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/autumn-pagoda-maples.gif" alt="Autumn Pagoda Maples, animated ASCII art" width="720">
+  <img src="autumn-pagoda-maples-1920x1080.gif" alt="Autumn Pagoda Maples, animated ASCII art" width="720">
 </p>
 
 <p align="center">
